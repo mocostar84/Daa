@@ -1,3 +1,5 @@
+mvn archetype:generate -DgroupId=com.example -DartifactId=MyApp -DinteractiveMode=false 
+
 <properties>   
 <maven.compiler.source>8</maven.compiler.source> 
 <maven.compiler.target>8</maven.compiler.target>    
